@@ -1,4 +1,4 @@
-[[State Governers]]
-[[District Commissioners]]
-[[Divisional Commissioners]]
-[[Municipal Staff]]
+1. [[State Governers]]
+1. [[District Commissioners]]
+1. [[Divisional Commissioners]]
+1. [[Municipal Staff]]
