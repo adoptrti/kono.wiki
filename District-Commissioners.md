@@ -1,0 +1,1 @@
+officer.fkey_place => lb_district.id_district
