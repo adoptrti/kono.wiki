@@ -1,3 +1,4 @@
-Data Report is generated using two static methods in AssemblyPolygon model:
-1. repMunicipals
-1. repACs 
+Data Report is generated using static methods:
+1. AssemblyPolygon::repMunicipals()
+1. AssemblyPolygon::repACs()
+1. Officer::repOfficers()
